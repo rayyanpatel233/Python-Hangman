@@ -1,7 +1,5 @@
 '''
 Name: Rayyan Patel
-TA: Christopher Kolios and Alec De Sousa
-Course Code: CPS109 - 112 - LAB
 
 This program takes the famous game hangman and implements it in python with a
 few differences. First of all the program implements classic hangman were the
